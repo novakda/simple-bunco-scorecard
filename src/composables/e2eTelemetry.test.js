@@ -11,7 +11,7 @@
  * The captured stream is written to telemetry/e2e-session.ndjson so it can be
  * pushed through the collector's own diff:
  *
- *   npm run replay -- telemetry/e2e-session.ndjson
+ *   pnpm replay telemetry/e2e-session.ndjson
  *
  * That closes the loop: same expectations, same comparison code, no phone.
  */

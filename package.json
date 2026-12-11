@@ -2,6 +2,7 @@
   "name": "simple-bunco-scorecard",
   "version": "0.0.0",
   "private": true,
+  "packageManager": "pnpm@11.16.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,7 +10,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest",
-    "sync": "npm run build && node scripts/sync.js",
+    "sync": "pnpm build && node scripts/sync.js",
     "golden": "node scripts/generate-golden.js --find --out telemetry/golden-game.json",
     "collect": "node scripts/telemetry-collector.js",
     "replay": "node scripts/telemetry-collector.js --replay"

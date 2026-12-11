@@ -17,7 +17,7 @@ URL is configured, so `/tools/bunco` behaves exactly as it did before.
 **1. Generate a golden game.**
 
 ```sh
-npm run golden
+pnpm golden
 ```
 
 Writes `telemetry/golden-game.json`. The `--find` flag (already in the script)
@@ -32,7 +32,7 @@ four seats, so the round results are honest rather than invented.
 **2. Start the collector on the laptop.**
 
 ```sh
-npm run collect
+pnpm collect
 ```
 
 Listens on `:31403`, binds `0.0.0.0` so the phone can reach it, appends every
@@ -42,7 +42,7 @@ golden game as it arrives. Ctrl-C prints the session report.
 **3. Serve the app on the tailnet.**
 
 ```sh
-npm run dev:tailnet
+pnpm dev:tailnet
 ```
 
 **4. Open it on the phone**, pointing at the collector:
@@ -88,7 +88,7 @@ the slowest gap usually points at a screen you had to work out.
 ## Re-running a saved session
 
 ```sh
-npm run replay -- telemetry/session-2026-08-14T19-04-11.ndjson
+pnpm replay telemetry/session-2026-08-14T19-04-11.ndjson
 ```
 
 Same comparison code as the live diff, so the two cannot disagree. Useful after
